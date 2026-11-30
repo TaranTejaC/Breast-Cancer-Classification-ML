@@ -57,7 +57,11 @@ SVM test accuracy 97.37%, precision 100%, recall 92.86%, F1 96.30%, ROC-AUC 99.2
 [![Watch demonstration](https://img.youtube.com/vi/x6xf2Wk2Gx4/0.jpg)](https://youtu.be/x6xf2Wk2Gx4)
 
 ## Team contributions
-Team members are listed above. Individual contributions remain to be confirmed by the team.
+| Team member | Roll number | Individual contributions |
+|---|---|---|
+| Taran Teja Chandragiri | SE24UMCS022 | Data preprocessing, exploratory data analysis and model implementation |
+| Hanum Akarsh Ramcharith Sharma Kotari | SE24UMCS018 | Model implementation and hyperparameter tuning |
+| Aditya Sohan | SE24UMCS019 | Model evaluation, visualization and documentation |
 
 ## Related research and critical review
 
