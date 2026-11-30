@@ -1,0 +1,6 @@
+model,cv_f1,parameters
+SVM,0.9674103219883271,"{'model__C': 10, 'model__gamma': 'scale'}"
+Logistic regression,0.9640480895915677,{'model__C': 1}
+Random forest,0.9519447457150247,{'model__max_depth': 8}
+Logistic regression top 10,0.946351132040333,{'model__C': 10}
+Majority baseline,0.0,{}
