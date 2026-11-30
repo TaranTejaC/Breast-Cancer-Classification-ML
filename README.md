@@ -59,5 +59,13 @@ SVM test accuracy 97.37%, precision 100%, recall 92.86%, F1 96.30%, ROC-AUC 99.2
 ## Team contributions
 Team members are listed above. Individual contributions remain to be confirmed by the team.
 
+## Related research and critical review
+
+Wolberg, Street and Mangasarian (1995), [Image analysis and machine learning applied to breast cancer diagnosis and prognosis](https://pubmed.ncbi.nlm.nih.gov/7612134/), Anal Quant Cytol Histol 17(2), 77–87. The following review is based on the published abstract.
+
+The study combined quantitative nuclear measurements from fine-needle aspiration images with computational classification, reducing reliance on subjective visual assessment. Its diagnostic development cohort comprised 569 patients. The authors reported 97% estimated accuracy using ten-fold validation and correct classification of all 75 additional patient samples. The separate prospective sample is a strength of the original study.
+
+Our project builds on the reusable idea of representing cell morphology as numerical features. Rather than extracting image features again, we benchmark logistic regression, random forest and SVM on the available tabular dataset, selecting models using malignant-class F1. We also investigate feature reduction and false-negative errors. Our 97.37% held-out accuracy cannot establish superiority over the original study because the evaluation protocols differ. Our three missed malignant cases highlight why accuracy alone is insufficient. A single historical dataset, correlated measurements and lack of external validation limit generalizability; independent multi-center testing and sensitivity-focused threshold selection are useful future directions. This is a comparative educational study, not a novel clinical diagnostic method.
+
 ## References and limitations
-Dataset and software references above. A detailed critical review of a relevant research paper remains to be completed. No external clinical validation or original data collection was performed.
+Dataset and software references above. No external clinical validation or original data collection was performed.
